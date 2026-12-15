@@ -2,7 +2,7 @@
   "type": "micro",
   "wake_word": "Hey Davis",
   "author": "Paul",
-  "website": "",
+  "website": "https://github.com/pm9r33n/hey-davis-wakeword",
   "model": "hey_davis.tflite",
   "trained_languages": ["en"],
   "version": 2,
